@@ -1,0 +1,17 @@
+ATIVIDADE – DESENVOLVIMENTO WEB I
+Tema: coleção de livros
+
+Arquivos:
+- index.html: página inicial com estilo.css (layout com menu vertical)
+- index-computador.html: cópia da inicial com estilo2.css (layout com menu horizontal fixo)
+- estilo.css e estilo2.css: dois layouts diferentes, usando variáveis de cores e fontes
+- detalhes.html e sobre.html: páginas auxiliares
+
+ANTES DE ENTREGAR:
+1. Troque as capas ilustrativas (placehold.co) por imagens reais dos livros, se você tiver.
+2. Confira se os títulos e informações correspondem ao seu tema e à sua coleção.
+3. O menu das páginas aponta para index-computador.html para acessar o segundo layout.
+4. Abra index.html e index-computador.html no navegador para conferir os dois estilos.
+5. Envie todos os arquivos juntos para o mesmo repositório GitHub.
+
+Observação: esta é uma base completa de exemplo. Se o HTML do seu projeto anterior já está pronto, mantenha seu conteúdo e adapte os links de navegação e os nomes dos arquivos CSS conforme a atividade pede.
