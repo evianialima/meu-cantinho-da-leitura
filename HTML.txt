@@ -1,0 +1,20 @@
+
+<div class="menu-area">
+    <input type="checkbox" id="menu" class="menu-checkbox">
+
+    <label for="menu" class="abrir-menu" aria-label="Abrir menu">
+        ☰
+    </label>
+
+    <label for="menu" class="fechar-menu" aria-label="Fechar menu">
+        ✕
+    </label>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="detalhes.html">Detalhes</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+        </ul>
+    </nav>
+</div>

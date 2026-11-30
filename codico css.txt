@@ -1,0 +1,151 @@
+
+/* Ajustes gerais do site */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    overflow-wrap: break-word;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Coleção de objetos */
+.colecao {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.objeto {
+    min-width: 0;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+/* Menu de navegação */
+.menu-checkbox {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.abrir-menu,
+.fechar-menu {
+    display: inline-block;
+    padding: 8px 12px;
+    cursor: pointer;
+    border: 1px solid #333;
+    border-radius: 5px;
+    background-color: #eeeeee;
+    font-size: 20px;
+}
+
+.fechar-menu {
+    display: none;
+}
+
+nav {
+    display: none;
+    width: 100%;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0;
+}
+
+nav li {
+    padding: 8px;
+}
+
+nav a {
+    text-decoration: none;
+}
+
+/* Abrir e fechar com clique */
+#menu:checked ~ nav {
+    display: block;
+}
+
+#menu:checked ~ .abrir-menu {
+    display: none;
+}
+
+#menu:checked ~ .fechar-menu {
+    display: inline-block;
+}
+
+/* Mostrar o menu ao passar o mouse */
+.menu-area:hover nav {
+    display: block;
+}
+
+/* Computadores e telas maiores */
+@media (min-width: 768px) {
+    .colecao {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .abrir-menu,
+    .fechar-menu {
+        display: none !important;
+    }
+
+    nav {
+        display: block;
+        width: auto;
+    }
+
+    nav ul {
+        display: flex;
+        gap: 20px;
+    }
+}
+
+/* Telas muito pequenas */
+@media (max-width: 360px) {
+    .container {
+        width: 94%;
+    }
+
+    .objeto {
+        padding: 10px;
+    }
+}
+
+/* Versão para impressão */
+@media print {
+    nav,
+    .abrir-menu,
+    .fechar-menu {
+        display: none !important;
+    }
+
+    body {
+        font-size: 12pt;
+        color: #000;
+        background: #fff;
+    }
+
+    .colecao {
+        grid-template-columns: 1fr 1fr;
+    }
+}
